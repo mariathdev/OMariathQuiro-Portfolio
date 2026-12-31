@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'"
+  /><title>O Mariath Quiro · Matheus Mariath</title
+  ><link rel="stylesheet" href="style.css" />
+  <script defer src="tour.js"></script>
+  <body>
+    <header>
+      <a href="https://github.com/mariathdev">Matheus Mariath</a
+      ><a href="https://github.com/mariathdev/OMariathQuiro-Portfolio"
+        >Ver no GitHub ↗</a
+      >
+    </header>
+    <main>
+      <section>
+        <div>
+          <small>Site profissional</small>
+          <h1>O Mariath Quiro</h1>
+          <p>
+            Desenvolvi uma biblioteca de tratamentos e o fluxo de agendamento. A
+            pessoa escolhe onde quer ser atendida e o tipo de consulta antes de
+            preencher os dados de contato.
+          </p>
+          <nav aria-label="Telas">
+            <button aria-pressed="true">Tratamentos</button
+            ><button aria-pressed="false">Agendamento</button
+            ><button aria-pressed="false">No celular</button>
+          </nav>
+        </div>
+        <div class="steps">
+          <button id="prev" aria-label="Anterior">←</button
+          ><output>01 / 03</output
+          ><button id="next" aria-label="Próxima">→</button>
+        </div>
+      </section>
+      <article aria-live="polite">
+        <figure>
+          <a
+            href="telas/1.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Tratamentos"
+            ><img src="telas/1.jpg" alt="O Mariath Quiro · Tratamentos"
+          /></a>
+          <figcaption>
+            Os filtros separam as áreas de atendimento e encurtam o caminho até
+            a descrição de cada serviço.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/2.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Agendamento"
+            ><img src="telas/2.jpg" alt="O Mariath Quiro · Agendamento"
+          /></a>
+          <figcaption>
+            O formulário começa pela escolha entre consultório e atendimento em
+            casa. Nesta captura, os campos estão vazios.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/3.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar No celular"
+            ><img src="telas/3.jpg" alt="O Mariath Quiro · No celular"
+          /></a>
+          <figcaption>
+            No celular, os cartões formam uma coluna e o botão de agendamento
+            fica no cabeçalho.
+          </figcaption>
+        </figure>
+      </article>
+    </main>
+    <footer>
+      Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a>
+    </footer>
+  </body>
+</html>
