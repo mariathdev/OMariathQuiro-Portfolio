@@ -143,3 +143,8 @@ footer {
     font-size: 13px;
   }
 }
+
+header .waguri { width: 90px; border-radius: 0; box-shadow: none; cursor: pointer; }
+@media (prefers-color-scheme: dark) { header .waguri { filter: invert(1); } }
+figure img { cursor: pointer; }
+.visit { display:inline-block; padding:10px 16px; border-radius:24px; background:var(--ink); color:var(--bg); font-size:14px; margin:6px 0; }
