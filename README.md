@@ -1,8 +1,9 @@
-<h1 align="center">O Mariath Quiro</h1>
-<p align="center"><strong>Da consulta aos tratamentos ao agendamento.</strong></p>
+<h1 align="center"><img src="telas/banner.svg" width="100%" alt="O Mariath Quiro"></h1>
+
+<p align="center"><strong>Escolha um tratamento e simule o agendamento de uma consulta.</strong></p>
 <p align="center"><a href="https://quiro.waguri.dev/">Abrir demonstração</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
 
-[![Tela de O Mariath Quiro](telas/1.jpg)](https://quiro.waguri.dev/)
+[![Demonstração interativa de O Mariath Quiro](telas/demo.jpg)](https://quiro.waguri.dev/)
 
 Desenvolvi uma biblioteca de tratamentos e o fluxo de agendamento. A pessoa escolhe onde quer ser atendida e o tipo de consulta antes de preencher os dados de contato.
 
@@ -24,4 +25,4 @@ Use dados fictícios. Os formulários funcionam em modo de demonstração, sem e
 
 O arquivo `index.html` abre a galeria local. Clique em uma captura para entrar na página correspondente da demonstração online.
 
-<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
+<p align="center"><a href="https://waguri.dev/"><img src="telas/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>
